@@ -1856,5 +1856,12 @@
     "addresses": [],
     "tags": ["2Miners"],
     "link": "https://2miners.com"
+  },
+  {
+    "id": 175,
+    "name": "Panchajanya",
+    "addresses": [],
+    "tags": ["/Panchajanya/"],
+    "link": "https://panchajanya.deshlaan.in/"
   }
 ]
